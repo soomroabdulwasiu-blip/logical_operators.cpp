@@ -15,3 +15,10 @@ It checks whether a student has passed or failed based on their marks in three s
 - Conditional Statements (`if`, `else`)  
 - Boolean Expressions
 
+## 👨‍💻 Author
+**Name:** Abdul Wasiu
+<br>
+**About Me:** I’m doing  **Software Engineering at Mehran University of Engineering and Technology Shaheed Zulifqar Ali bhutto Campus Khairpur Sindh, Pakistan** and tech learner who loves exploring C++ concepts and building projects that improve coding skills 💡.
+
+
+GitHub is my journey to improve step by step 🚀
